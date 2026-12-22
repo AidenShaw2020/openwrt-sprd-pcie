@@ -1,0 +1,48 @@
+# File-level licensing
+
+Original headers control. See [GPL v2](LICENSES/GPL-2.0) and [the syscall exception](LICENSES/Linux-syscall-note). No extension of the exception to unmarked files.
+
+- kernel/sprd-pcie/src/include/mdm_ctrl.h — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/include/pcie-rc-sprd.h — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/include/sipa.h — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/include/sipc.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/include/sipc_big_to_little.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/include/sprd_mpm.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/include/sprd_pcie_ep_device.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/include/sprd_pcie_resource.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/mcd/modem_ctrl.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/pcie_client_resource.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/pcie_host_resource.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/pcie_sipa_res.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/pcie_sipa_res.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/sprd_pcie_ep_device.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pcie/sprd_pcie_quirks.c — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/power_manager/power_manager.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/pwake_function/ipq4019/pcie-qcom.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_core.c — GPL-2.0 WITH Linux-syscall-note
+- kernel/sprd-pcie/src/sipa/sipa_core.h — GPL-2.0 WITH Linux-syscall-note
+- kernel/sprd-pcie/src/sipa/sipa_debugfs.c — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipa/sipa_dele_cmn.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_dummy.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_eth.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_eth.h — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipa/sipa_nic.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_phy_v0/sipa_common_fifo_hal.c — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipa/sipa_phy_v0/sipa_fifo_irq_hal.c — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipa/sipa_phy_v0/sipa_fifo_phy.h — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipa/sipa_skb_recv.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipa/sipa_skb_send.c — no explicit GPL marker detected, verify provenance
+- kernel/sprd-pcie/src/sipc/sblock.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sblock.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sbuf.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sbuf.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sipc.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sipc_debugfs.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sipc_debugfs.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/sipc_priv.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/smem.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/smsg.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/spipe.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/spipe.h — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/spool.c — GPL reference, see header or module declaration
+- kernel/sprd-pcie/src/sipc/spool.h — GPL reference, see header or module declaration
